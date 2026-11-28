@@ -41,8 +41,8 @@ markdown_extensions:
 nav:
   - Inicio: index.md
   - Corte Cerámico:
-      - Cortadoras Manuales (Rubi): corte-ceramico/rubi-cortadoras-manuales.md
-      - Test · Cortadoras Manuales (Rubi): corte-ceramico/test-rubi-cortadoras-manuales.md
+      - Cortadoras Manuales (Rubi): corte-ceramico/rubi-cortadoras.md
+      - Test · Cortadoras Manuales (Rubi): corte-ceramico/test-rubi-cortadoras.md
   - Soldadura:
-      - Procesos y Electrodos (Lincoln): soldadura/lincoln-electrodos-procesos.md
-      - Test · Procesos y Electrodos (Lincoln): soldadura/test-lincoln-electrodos-procesos.md
+      - Procesos y Electrodos (Lincoln): soldadura/lincoln.md
+      - Test · Procesos y Electrodos (Lincoln): soldadura/test-lincoln.md
