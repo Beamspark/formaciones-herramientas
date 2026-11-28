@@ -113,3 +113,9 @@ Cuando el cliente vaya a alimentar el equipo mediante un grupo electrógeno en o
 | :--- | :--- | :--- | :--- |
 | **Ø 0,8 mm** | 50 - 230 A | **8 - 10 l/min** | El caudal de gas en litros/minuto equivale aproximadamente a **10 veces el diámetro del hilo** en milímetros. |
 | **Ø 1,0 mm** | 70 - 280 A | **10 - 12 l/min** | Ajustar ligeramente al alza si existe ligera corriente de aire en el taller. |
+
+---
+
+¿Quieres comprobar lo aprendido?
+
+[Ir al test de autoevaluación :material-arrow-right:](test-lincoln.md){ .md-button .md-button--primary }
