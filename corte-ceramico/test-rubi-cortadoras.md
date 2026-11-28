@@ -1,4 +1,4 @@
-[← Volver a la ficha técnica](./index.md)
+[← Volver a la ficha técnica](./rubi-cortadoras.md)
 
 ---
 # Test · Corte, Manipulación y Mezcla Cerámica (RUBI)
