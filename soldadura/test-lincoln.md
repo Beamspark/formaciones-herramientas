@@ -1,4 +1,4 @@
-[← Volver a la ficha técnica](./index.md)
+[← Volver a la ficha técnica](./lincoln.md)
 
 ---
 # Test · Soldadura y Corte por Plasma (Lincoln Electric / Bester)
