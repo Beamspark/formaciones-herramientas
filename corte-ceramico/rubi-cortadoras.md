@@ -163,8 +163,6 @@ Ambos modelos incorporan arranque suave progresivo (*Soft Start*) para evitar sa
 
 ### Requisitos obligatorios para abrir expediente SAT
 
-Para tramitar cualquier incidencia técnica con el fabricante (**Teléfono SAT:** `977 16 90 50` / **Correo:** `aftersales@rubi.com`), es obligatorio adjuntar:
-
 1. **Descripción técnica detallada** de la anomalía observada.
 2. **Copia legible de la factura o ticket** de compra del cliente.
 3. **Pruebas gráficas:** Fotografías nítidas del defecto y/o vídeo breve mostrando el fallo en funcionamiento.
