@@ -177,3 +177,9 @@ Ambos modelos incorporan arranque suave progresivo (*Soft Start*) para evitar sa
 !!! warning "Nota de mostrador"
     * **Bloqueo automático:** Sin la fotografía legible del **número de serie**, el sistema técnico rechaza y bloquea la apertura del expediente de garantía. Captúrala siempre delante del cliente al recepcionar la máquina.
     * **Notificación total de incidencias:** Es obligatorio registrar e informar **todas las reclamaciones**, incluidas aquellas provocadas por un mal uso evidente fuera de garantía (discos partidos por torsión lateral, mangos rotos por apalancamiento), para el seguimiento de calidad e I+D del fabricante.
+
+---
+
+¿Quieres comprobar lo aprendido?
+
+[Ir al test de autoevaluación :material-arrow-right:](test-rubi-cortadoras.md){ .md-button .md-button--primary }
