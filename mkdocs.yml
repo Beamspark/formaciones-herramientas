@@ -37,3 +37,10 @@ markdown_extensions:
   - pymdownx.superfences
   - attr_list
   - tables
+
+nav:
+  - Inicio: index.md
+  - Corte Cerámico:
+      - Cortadoras Manuales (Rubi): corte-ceramico/rubi-cortadoras-manuales.md
+  - Soldadura:
+      - Procesos y Electrodos (Lincoln): soldadura/lincoln-electrodos-procesos.md
