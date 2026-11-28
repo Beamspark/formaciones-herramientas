@@ -1,0 +1,77 @@
+:root {
+  --md-primary-fg-color: #0f2c59;
+  --md-primary-fg-color--light: #1d437a;
+  --md-primary-fg-color--dark: #091c3a;
+}
+
+[data-md-color-scheme="default"] {
+  --md-accent-fg-color: #e65100;
+  --md-accent-fg-color--transparent: rgba(230, 81, 0, 0.1);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #1e2229;
+  --md-accent-fg-color: #ff7043;
+  --md-accent-fg-color--transparent: rgba(255, 112, 67, 0.12);
+}
+
+/* Estilos para los bloques de test interactivos */
+details.quiz-option {
+  border: 1px solid rgba(15, 44, 89, 0.25);
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+  padding: 0.6rem 1rem;
+  transition: border-color 0.2s ease;
+}
+
+details.quiz-option:hover {
+  border-color: var(--md-accent-fg-color);
+}
+
+details.quiz-option summary {
+  cursor: pointer;
+  font-weight: 500;
+  list-style: none;
+}
+
+details.quiz-option .feedback {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed rgba(128, 128, 128, 0.3);
+  font-size: 0.92rem;
+}
+
+details.quiz-option.correct[open] {
+  border-color: #2e7d32;
+  background-color: rgba(46, 125, 50, 0.08);
+}
+
+details.quiz-option.correct .feedback-title {
+  color: #2e7d32;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+details.quiz-option.incorrect[open] {
+  border-color: #c62828;
+  background-color: rgba(198, 40, 40, 0.08);
+}
+
+details.quiz-option.incorrect .feedback-title {
+  color: #c62828;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+/* Resaltado visual de la opción pulsada por el usuario */
+details.quiz-option.user-selected {
+  border-width: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+details.quiz-option.user-selected > summary::after {
+  content: " (Tu elección)";
+  font-size: 0.82rem;
+  font-weight: 700;
+  opacity: 0.85;
+}
